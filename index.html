@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BPO | 2931 Breezewood Ave, Suites 100, 103 &amp; 105 | Grant-Murray Real Estate</title>
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Mont;src:url(fonts/Montserrat-Light.ttf);font-weight:300}
+@font-face{font-family:Mont;src:url(fonts/Montserrat-Regular.ttf);font-weight:400}
+@font-face{font-family:Mont;src:url(fonts/Montserrat-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Mont;src:url(fonts/Montserrat-Bold.ttf);font-weight:700}
+@font-face{font-family:Mont;src:url(fonts/Montserrat-ExtraBold.ttf);font-weight:800}
+:root{--dg:#0a2e1c;--g:#17613c;--g2:#0f4329;--gold:#a87c47;--cream:#f6f2ea;--ink:#1f2a24;--mute:#5c6660;--rule:#e4ddd0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Mont,Arial,sans-serif;color:var(--ink);background:#e9e6df;font-size:13.5px;line-height:1.55}
+img{display:block;max-width:100%}
+.toolbar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 18px;background:var(--dg);color:#fff}
+.toolbar img{height:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#fff;border:0;border-radius:999px;padding:9px 18px;font:700 12px Mont,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.btn svg{width:15px;height:15px;fill:currentColor}
+.page{position:relative;width:min(1100px,100% - 24px);margin:18px auto;background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.08);padding:44px 56px 64px 92px;overflow:hidden}
+.bar{position:absolute;left:0;top:0;bottom:0;width:46px;background:linear-gradient(180deg,#17613c,#0a2e1c)}
+.bar span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-90deg);white-space:nowrap;color:rgba(255,255,255,.7);font-size:9px;letter-spacing:.5em;font-weight:500}
+.bar b{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#fff;font-size:13px;font-weight:700}
+.bar b:before{content:"";display:block;width:14px;height:2px;background:var(--gold);margin:0 auto 6px}
+.logo{position:absolute;top:38px;right:56px;height:34px}
+.lbl{font-size:10px;font-weight:700;letter-spacing:.32em;color:var(--gold);text-transform:uppercase}
+.lbl i{font-style:normal;color:#9a9a9a;margin-right:8px}
+h2{font-size:32px;line-height:1.15;color:var(--dg);font-weight:800;margin:4px 0 20px;padding-right:200px}
+h2 span{font-weight:300;color:var(--g)}
+h3{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--g);font-weight:700;margin:16px 0 8px;display:flex;align-items:center;gap:10px}
+h3:after{content:"";flex:1;height:1px;background:var(--gold);opacity:.6}
+p{margin:0 0 9px}
+.lead{font-size:15.5px;line-height:1.5;color:var(--ink)}
+.lead b{color:var(--g)}
+.foot{position:absolute;left:92px;right:56px;bottom:20px;display:flex;justify-content:space-between;border-top:1px solid var(--rule);padding-top:8px;font-size:9px;letter-spacing:.22em;color:#8a8a8a;text-transform:uppercase}
+.foot b{color:var(--g)}
+.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:28px}
+.grid2e{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 16px}
+.tile{border-radius:14px;padding:14px 16px;background:var(--cream)}
+.tile .v{font-size:22px;font-weight:800;color:var(--dg);line-height:1.15}
+.tile .k{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-top:4px;font-weight:600}
+.tile.dk{background:linear-gradient(160deg,#17613c,#0a2e1c)}.tile.dk .v{color:#fff}.tile.dk .k{color:#cfe0d5}
+.offer .tile .v{white-space:nowrap;font-size:19px}
+.tile.gd{background:var(--gold)}.tile.gd .v{color:#fff}.tile.gd .k{color:#fbf1e3}
+.card{border-radius:16px;background:linear-gradient(165deg,#17613c,#0a2e1c);color:#fff;padding:20px 22px}
+.card .lbl{color:#d9b884;display:flex;align-items:center;gap:10px;margin-bottom:8px}.card .lbl:after{content:"";flex:1;height:1px;background:rgba(217,184,132,.5)}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:12.5px}
+.kv:last-child{border-bottom:0}
+.kv span{font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:#d9b884;font-weight:600;padding-top:2px}
+.kv b{text-align:right;font-weight:600}
+.cream{background:var(--cream);border-radius:14px;padding:16px 18px}
+.checks{list-style:none}
+.checks li{position:relative;padding-left:26px;margin:0 0 8px;font-size:12.5px}
+.checks li:before{content:"";position:absolute;left:0;top:2px;width:16px;height:16px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.3l2.6 2.5L12 5.4' stroke='white' stroke-width='2' fill='none'/%3E%3C/svg%3E") center/12px no-repeat}
+.card .checks li{color:#f2f2f2}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-size:11.5px}
+th{background:var(--dg);color:#fff;font-weight:600;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;padding:8px 8px;text-align:left}
+td{padding:7px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+tr:nth-child(even) td{background:#faf8f3}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr.tot td{font-weight:700;background:var(--cream)!important;color:var(--dg)}
+tr.neg td{color:#8a3b2b}
+.ph{border-radius:12px;object-fit:cover;width:100%}
+.cap{font-size:10px;color:var(--mute);margin-top:4px;letter-spacing:.04em}
+.small{font-size:11px;color:var(--mute)}
+.note{font-size:10.5px;color:var(--mute);line-height:1.45}
+.note a{color:var(--g)}
+.pill{display:inline-block;background:var(--cream);color:var(--g);border-radius:999px;padding:2px 10px;font-size:10px;font-weight:700;letter-spacing:.08em}
+/* cover */
+.cover{padding:0;display:grid;grid-template-columns:44% 56%;grid-template-rows:1fr auto auto;min-height:780px}
+.cv-l{background:linear-gradient(160deg,#17613c 0%,#0f4329 45%,#0a2e1c 100%);color:#fff;padding:46px 40px 30px;display:flex;flex-direction:column}
+.cv-l img{height:44px;width:auto;align-self:flex-start}
+.cv-l .lbl{color:#d9b884;margin-top:auto;line-height:2}
+.cv-l h1{font-size:50px;line-height:1.02;font-weight:800;margin:14px 0 18px}
+.cv-l .gr{width:64px;height:3px;background:var(--gold);margin-bottom:16px}
+.cv-l .sub{font-size:17px;font-weight:600;line-height:1.35}
+.cv-l .loc{font-size:12.5px;color:#cfe0d5;margin-top:10px}
+.cv-l .by{margin-top:auto;padding-top:26px;font-size:11.5px;color:#e6efe9}
+.cv-l .by b{color:#d9b884}
+.cv-r{position:relative;background:url(img/b-000.jpg) center/cover}
+.badge{position:absolute;top:34px;right:30px;background:var(--gold);color:#fff;border-radius:999px;padding:11px 22px;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.strip{grid-column:1/3;display:grid;grid-template-columns:repeat(5,1fr);background:#fff;padding:18px 40px}
+.strip div{border-left:1px solid var(--rule);padding:0 18px}.strip div:first-child{border-left:0;padding-left:0}
+.strip .v{font-size:20px;font-weight:800;color:var(--dg)}.strip .v.gold{color:var(--gold)}
+.strip .k{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.cv-foot{grid-column:1/3;background:var(--g);color:#e6efe9;text-align:center;font-size:10px;letter-spacing:.24em;padding:13px;text-transform:uppercase}
+@media screen and (max-width:860px){
+ .page{padding:30px 18px 64px 58px}.bar{width:34px}.logo{position:static;height:28px;margin-bottom:14px}
+ h2{padding-right:0;font-size:26px}.foot{left:58px;right:18px;font-size:8px;letter-spacing:.1em}
+ .grid2,.grid2e,.grid3{grid-template-columns:1fr}.tiles{grid-template-columns:1fr 1fr}
+ .cover{grid-template-columns:1fr;min-height:0;padding:0}.cv-r{min-height:260px;grid-row:1}.cv-l{grid-row:2}
+ .cv-l h1{font-size:38px}.strip{grid-column:1;grid-template-columns:1fr 1fr;gap:14px;padding:18px}.strip div{border-left:0;padding:0}.cv-foot{grid-column:1}
+ .tw table{min-width:640px}
+}
+@page{size:11in 8.5in;margin:0}
+@media print{
+ body{background:#fff;font-size:10.6px}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .toolbar{display:none}
+ .page{width:11in;height:8.5in;margin:0;box-shadow:none;break-after:page;padding:.42in .55in .6in .9in}
+ .page:last-child{break-after:auto}
+ .cover{padding:0;min-height:0;grid-template-rows:1fr auto auto}
+ .logo{top:.38in;right:.55in;height:30px}
+ h2{font-size:27px;margin-bottom:14px}
+ .lead{font-size:13px}
+ table{font-size:9.4px}th{font-size:8px;padding:6px 6px}td{padding:5px 6px}
+ .kv{font-size:10.5px;padding:5px 0}
+ .checks li{font-size:10.4px;margin-bottom:6px}
+ .note{font-size:9.2px}
+ .foot{left:.9in;right:.55in;bottom:.22in}
+ .tile .v{font-size:19px}
+ .cv-l h1{font-size:46px}
+}
+</style>
+</head>
+<body>
+<div class="toolbar"><img src="img/logo-white.png" alt="Grant-Murray Real Estate"><button class="btn" onclick="window.print()"><svg viewBox="0 0 24 24"><path d="M6 9V2h12v7h2a2 2 0 0 1 2 2v7h-4v4H6v-4H2v-7a2 2 0 0 1 2-2h2zm2-5v5h8V4H8zm8 14H8v3h8v-3zm2-2h2v-5H4v5h2v-2h12v2z"/></svg>Print / PDF</button></div>
+
+<!-- COVER -->
+<section class="page cover">
+ <div class="cv-l">
+  <img src="img/logo-white.png" alt="Grant-Murray Real Estate">
+  <div class="lbl">Broker Price Opinion<br>Buyer Advisory &nbsp;|&nbsp; Office Condominium</div>
+  <h1>2931<br>Breezewood Ave</h1>
+  <div class="gr"></div>
+  <div class="sub">Suites 100, 103 &amp; 105<br>Three First-Floor Office Condos</div>
+  <div class="loc">Huff Built Office Condo &middot; Off Raeford Road<br>Fayetteville, North Carolina 28303</div>
+  <div class="by"><b>Prepared for</b> Srini (Srinivas Perumandla)<br>Seymour Investments LLC<br><b>Prepared by</b> Patrick Murray, CCIM, SIOR &middot; December 16, 2026</div>
+ </div>
+ <div class="cv-r"><div class="badge">Opinion of Value&nbsp; $390,000</div></div>
+ <div class="strip">
+  <div><div class="v">&plusmn;2,537 SF</div><div class="k">Three suites, 1st floor</div></div>
+  <div><div class="v gold">$154/SF</div><div class="k">Opinion of value</div></div>
+  <div><div class="v">$17.50/SF</div><div class="k">Market rent, mod. gross</div></div>
+  <div><div class="v">6&ndash;9 Mo</div><div class="k">Est. time to lease</div></div>
+  <div><div class="v">46 Spaces</div><div class="k">Shared surface parking</div></div>
+ </div>
+ <div class="cv-foot">Grant-Murray Real Estate &nbsp;|&nbsp; 150 N McPherson Church Rd, Fayetteville, NC 28303 &nbsp;|&nbsp; www.grantmurrayre.com</div>
+</section>
+
+<!-- 01 EXEC SUMMARY -->
+<section class="page">
+ <div class="bar"><span>GRANT-MURRAY REAL ESTATE</span><b>02</b></div><img class="logo" src="img/logo-green.png" alt="">
+ <div class="lbl"><i>01</i>The Bottom Line</div>
+ <h2>Executive <span>Summary</span></h2>
+ <div class="grid2">
+  <div>
+   <p class="lead">Our opinion of the as-is market value of <b>Suites 100, 103 &amp; 105</b> is <b>$390,000</b> (about <b>$154/SF</b> on the brochure's 2,537 SF). That is about <b>13% below the $449,000 asking price</b> ($176.98/SF).</p>
+   <p>The three suites are vacant, renovated first-floor office condominium units in a 2002 brick office building just off Raeford Road. Closed sales of comparable office condos and small freestanding offices, adjusted to the subject, point to about <b>$160/SF</b>, or about $405,000. That figure reflects what an owner-user would pay.</p>
+   <p>As an investment the numbers are thinner. At a market rent of $17.50/SF modified gross, stabilized NOI is about <b>$25,200</b>, which supports about <b>$315,000</b> at an 8.0% cap rate. That is before the cost of getting the space leased. After about 9 months of downtime, carrying costs, a 6% leasing commission, a light refresh and free rent, the as-is investment value is about <b>$240,000</b>.</p>
+   <p>Most likely buyers for vacant, turnkey space this size are owner-users, so the sales comparison carries most of the weight. We trimmed it for the vacancy, for <b>two other suites for lease in the same building</b>, and for a 53 SF gap between the brochure and county square footage.</p>
+   <h3>Recommended Offer Range</h3>
+   <div class="tiles offer" style="grid-template-columns:repeat(3,1fr);margin-bottom:0">
+    <div class="tile"><div class="v">$350,000</div><div class="k">Opening offer</div></div>
+    <div class="tile gd"><div class="v">$365K&ndash;$380K</div><div class="k">Target to settle</div></div>
+    <div class="tile dk"><div class="v">$390,000</div><div class="k">Walk-away ceiling</div></div>
+   </div>
+  </div>
+  <div>
+   <div class="card">
+    <div class="lbl">Value Summary</div>
+    <div class="kv"><span>Asking price</span><b>$449,000 ($176.98/SF)</b></div>
+    <div class="kv"><span>Sales comparison</span><b>$405,000 ($160/SF)</b></div>
+    <div class="kv"><span>Income, stabilized</span><b>$315,000 (8.0% cap)</b></div>
+    <div class="kv"><span>Income, as-is vacant</span><b>$240,000</b></div>
+    <div class="kv"><span>Opinion of value</span><b style="color:#e7c48f">$390,000 ($154/SF)</b></div>
+    <div class="kv"><span>Value range</span><b>$375,000 &ndash; $405,000</b></div>
+    <div class="kv"><span>2026 county value</span><b>$306,844</b></div>
+    <div class="kv"><span>Market rent</span><b>$17.50/SF mod. gross</b></div>
+    <div class="kv"><span>Est. time to lease</span><b>6&ndash;9 months (single user)</b></div>
+    <div class="kv"><span>Stabilized NOI</span><b>&asymp; $25,200</b></div>
+    <div class="kv"><span>Effective date</span><b>December 16, 2026</b></div>
+   </div>
+   <img class="ph" src="img/b-005.jpg" alt="2931 Breezewood exterior" style="height:150px;margin-top:14px">
+  </div>
+ </div>
+ <div class="foot"><span><b>2931 Breezewood Ave</b> &middot; Broker Price Opinion</span><span>grantmurrayre.com &middot; 910.861.0449</span></div>
+</section>
+
+<!-- 02 PROPERTY -->
+<section class="page">
+ <div class="bar"><span>GRANT-MURRAY REAL ESTATE</span><b>03</b></div><img class="logo" src="img/logo-green.png" alt="">
+ <div class="lbl"><i>02</i>The Property</div>
+ <h2>Subject <span>Overview</span></h2>
+ <div class="grid2">
+  <div>
+   <p class="lead">Three adjoining <b>first-floor suites</b> in the Huff Built Office Condo, a two-story brick office building of about 14,000 SF built in 2002 on Breezewood Avenue, a block off Raeford Road.</p>
+   <p>The space was last occupied by Fayetteville Neuropsychology. It was renovated in 2019 and has a reception and waiting area, private offices, restrooms and a kitchenette, which suits medical, counseling or professional office users. The seller reports the HVAC was replaced in 2019 and the HOA replaced the roof about four years ago. HOA dues are about $672 a month for all three suites, including water. The building has 46 shared surface parking spaces and is zoned O&amp;I.</p>
+   <p>Each suite is a <b>separately deeded condo unit with its own tax parcel</b>. That allows a buyer to lease, finance or later sell the suites one at a time, which helps the exit.</p>
+   <h3>Suites &amp; County Records</h3>
+   <div class="tw"><table>
+    <tr><th>Suite</th><th>Tax REID</th><th class="n">County GLA</th><th class="n">2026 Tax Value</th><th class="n">Value/SF</th></tr>
+    <tr><td>100</td><td>0427108862100</td><td class="n">1,317 SF</td><td class="n">$162,952</td><td class="n">$123.73</td></tr>
+    <tr><td>103</td><td>0427108862103</td><td class="n">747 SF</td><td class="n">$97,782</td><td class="n">$130.90</td></tr>
+    <tr><td>105</td><td>0427108862105</td><td class="n">420 SF</td><td class="n">$46,110</td><td class="n">$109.79</td></tr>
+    <tr class="tot"><td>Total</td><td>Brochure: &plusmn;2,537 SF</td><td class="n">2,484 SF</td><td class="n">$306,844</td><td class="n">$123.53</td></tr>
+   </table></div>
+   <p class="small" style="margin-top:6px">Owner of record: HFRF LLC (deed 10/15/2019, Bk 10608/Pg 446). The brochure's 2,537 SF is 53 SF (2%) more than the county's 2,484 SF. This report values on the brochure figure, with the county figure as a check.</p>
+  </div>
+  <div>
+   <div class="card" style="padding:16px 20px">
+    <div class="lbl">Property Facts</div>
+    <div class="kv"><span>Address</span><b>2931 Breezewood Ave, Ste 100/103/105</b></div>
+    <div class="kv"><span>City</span><b>Fayetteville, NC 28303</b></div>
+    <div class="kv"><span>Property type</span><b>Office condominium, 1st floor</b></div>
+    <div class="kv"><span>Building</span><b>&plusmn;14,000 SF, 2 stories, brick</b></div>
+    <div class="kv"><span>Year built</span><b>2002; suites renovated 2019</b></div>
+    <div class="kv"><span>Zoning</span><b>O&amp;I (Office &amp; Institutional)</b></div>
+    <div class="kv"><span>Parking</span><b>46 shared surface spaces</b></div>
+    <div class="kv"><span>HOA</span><b>&asymp; $672/mo (incl. water)</b></div>
+    <div class="kv"><span>Traffic</span><b>Raeford Rd &plusmn;34,500 VPD</b></div>
+    <div class="kv"><span>Occupancy</span><b>Vacant</b></div>
+   </div>
+   <div class="grid2e" style="gap:10px;margin-top:12px">
+    <img class="ph" src="img/b-014.jpg" alt="Reception" style="height:112px">
+    <img class="ph" src="img/b-018.jpg" alt="Private office" style="height:112px">
+   </div>
+  </div>
+ </div>
+ <div class="foot"><span><b>2931 Breezewood Ave</b> &middot; Broker Price Opinion</span><span>grantmurrayre.com &middot; 910.861.0449</span></div>
+</section>
+
+<!-- 03 PHOTOS / PLANS -->
+<section class="page">
+ <div class="bar"><span>GRANT-MURRAY REAL ESTATE</span><b>04</b></div><img class="logo" src="img/logo-green.png" alt="">
+ <div class="lbl"><i>03</i>Move-In Ready Space</div>
+ <h2>Floor Plans <span>&amp; Interiors</span></h2>
+ <div class="grid3">
+  <div><img class="ph" src="img/b-034.jpg" alt="Suite 100 floor plan" style="height:190px;object-fit:contain;background:#fff;border:1px solid var(--rule)"><div class="cap"><b>Suite 100</b> &middot; 1,317 SF (county)</div></div>
+  <div><img class="ph" src="img/b-037.jpg" alt="Suite 103 floor plan" style="height:190px;object-fit:contain;background:#fff;border:1px solid var(--rule)"><div class="cap"><b>Suite 103</b> &middot; 747 SF (county)</div></div>
+  <div><img class="ph" src="img/b-040.jpg" alt="Suite 105 floor plan" style="height:190px;object-fit:contain;background:#fff;border:1px solid var(--rule)"><div class="cap"><b>Suite 105</b> &middot; 420 SF (county)</div></div>
+ </div>
+ <div class="grid3" style="margin-top:16px">
+  <img class="ph" src="img/b-016.jpg" alt="Waiting area" style="height:150px">
+  <img class="ph" src="img/b-023.jpg" alt="Office" style="height:150px">
+  <img class="ph" src="img/b-027.jpg" alt="Kitchenette" style="height:150px">
+ </div>
+ <div class="grid3" style="margin-top:14px">
+  <img class="ph" src="img/b-010.jpg" alt="Aerial" style="height:150px">
+  <img class="ph" src="img/b-022.jpg" alt="Office" style="height:150px">
+  <img class="ph" src="img/b-030.jpg" alt="Monument sign" style="height:150px;object-fit:cover;object-position:center 30%">
+ </div>
+ <p class="small" style="margin-top:8px">Floor plans and photos are from the listing brochure. The plans show the suites can be leased together or separately. Suite labels follow the brochure's page order; confirm each plan against its suite before any lease marketing.</p>
+ <div class="foot"><span><b>2931 Breezewood Ave</b> &middot; Broker Price Opinion</span><span>grantmurrayre.com &middot; 910.861.0449</span></div>
+</section>
+
+<!-- 04 SALES COMPS -->
+<section class="page">
+ <div class="bar"><span>GRANT-MURRAY REAL ESTATE</span><b>05</b></div><img class="logo" src="img/logo-green.png" alt="">
+ <div class="lbl"><i>04</i>Closed Sales</div>
+ <h2>Sales <span>Comparables</span></h2>
+ <p>We researched these sales ourselves in Cumberland County deed and tax records, not from the listing. Each price is taken from the deed's excise stamps. The comps are closed sales of office condos and small owner-user offices in central and west Fayetteville from 2025 to 2026.</p>
+ <div class="tw"><table>
+  <tr><th>#</th><th>Property</th><th>Type</th><th>Sale date</th><th class="n">Price</th><th class="n">SF</th><th class="n">$/SF</th><th>Notes</th></tr>
+  <tr><td>1</td><td>2018 Fort Bragg Rd #108</td><td>Office condo (Midtown Office Park)</td><td>02/11/2026</td><td class="n">$230,000</td><td class="n">1,336</td><td class="n">$172.16</td><td>Bk 12443/710</td></tr>
+  <tr><td>2</td><td>2018 Fort Bragg Rd #104</td><td>Office condo (Midtown Office Park)</td><td>10/10/2025</td><td class="n">$212,000</td><td class="n">1,332</td><td class="n">$159.16</td><td>Bk 12352/523</td></tr>
+  <tr><td>3</td><td>231 Fairway Dr</td><td>Freestanding office, OI</td><td>09/01/2026</td><td class="n">$450,000</td><td class="n">2,472</td><td class="n">$182.04</td><td>Bk 12613/832; fee simple</td></tr>
+  <tr><td>4</td><td>3416 Melrose Rd</td><td>Freestanding office, OI</td><td>08/19/2025</td><td class="n">$510,000</td><td class="n">2,526</td><td class="n">$201.90</td><td>Bk 12309/373; hospital area</td></tr>
+  <tr><td>5</td><td>2413 Robeson St #3</td><td>Office condo (Georgetown)</td><td>01/16/2025</td><td class="n">$195,000</td><td class="n">1,402</td><td class="n">$139.09</td><td>Older complex</td></tr>
+  <tr><td>6</td><td>5414 Yadkin Rd</td><td>Freestanding office, LC</td><td>10/29/2026</td><td class="n">$340,000</td><td class="n">1,675</td><td class="n">$202.99</td><td>Commercial zoning</td></tr>
+ </table></div>
+ <div class="grid2e" style="margin-top:14px">
+  <div class="cream">
+   <h3 style="margin-top:0">Counter-Evidence &amp; Context</h3>
+   <ul class="checks">
+    <li><b>Same building:</b> Suite 101 sold for $158/SF (11/2020), Suite 202 for $179/SF (10/2020), Suite 104 for $112/SF (9/2020) and Suite 102 for $164/SF (7/2023, no excise stamps, so the price is unconfirmed).</li>
+    <li><b>Low end:</b> 516 Owen Dr sold for $123/SF (2/2026), 1256 Fort Bragg Rd for $136/SF and 3738 Boone Trail for $117/SF after about 518 days on market (11/2026).</li>
+    <li><b>Investor sale:</b> 5511 Ramsey St #201, a second-floor office condo, sold for about $287,500 (about $149/SF) in December 2026, according to public listing data. It has not been confirmed in county records, so it is shown for reference only.</li>
+   </ul>
+  </div>
+  <div class="cream">
+   <h3 style="margin-top:0">Excluded or Unverified</h3>
+   <ul class="checks">
+    <li>2823 Raeford Rd and 957 Old McPherson Church Rd: the excise stamps don't match the county sale price, so these were left out.</li>
+    <li>517 Owen Dr ($255,000, 11/2026): the county shows no building area, so $/SF can't be confirmed.</li>
+    <li>The listing's history matters. It first went out at $585,000 for 3,909 SF ($150/SF), then dropped to $449,000 when the square footage was corrected to 2,537 SF, so the asking price per SF went up.</li>
+   </ul>
+  </div>
+ </div>
+ <div class="foot"><span><b>2931 Breezewood Ave</b> &middot; Broker Price Opinion</span><span>grantmurrayre.com &middot; 910.861.0449</span></div>
+</section>
+
+<!-- 05 ADJUSTMENTS -->
+<section class="page">
+ <div class="bar"><span>GRANT-MURRAY REAL ESTATE</span><b>06</b></div><img class="logo" src="img/logo-green.png" alt="">
+ <div class="lbl"><i>05</i>Sales Comparison</div>
+ <h2>Adjustment <span>Matrix</span></h2>
+ <div class="tw"><table>
+  <tr><th>Comp property</th><th>Unadj. $/SF</th><th>Net Adj. %</th><th>What was adjusted</th><th>Adj. $/SF</th></tr>
+  <tr><td>1. 2018 Fort Bragg Rd #108</td><td class="n">$172.16</td><td class="n">&minus;5%</td><td>Single smaller unit; buyers pay more per SF for small units (&minus;5%). Condo format, location and finish are similar.</td><td class="n">$163.55</td></tr>
+  <tr><td>2. 2018 Fort Bragg Rd #104</td><td class="n">$159.16</td><td class="n">&minus;3%</td><td>Market conditions, October 2025 sale (+2%); smaller unit (&minus;5%).</td><td class="n">$154.39</td></tr>
+  <tr><td>3. 231 Fairway Dr</td><td class="n">$182.04</td><td class="n">&minus;12%</td><td>Freestanding building that owns its land and parking, with no HOA dues or association control (&minus;12%). Size and age are similar.</td><td class="n">$160.20</td></tr>
+  <tr><td>4. 3416 Melrose Rd</td><td class="n">$201.90</td><td class="n">&minus;18%</td><td>Freestanding, fee simple (&minus;12%); hospital-corridor medical location (&minus;8%); market conditions, August 2025 sale (+2%).</td><td class="n">$165.56</td></tr>
+  <tr><td>5. 2413 Robeson St #3</td><td class="n">$139.09</td><td class="n">+8%</td><td>Older complex in inferior condition (+10%); market conditions, January 2025 sale (+3%); smaller unit (&minus;5%).</td><td class="n">$150.22</td></tr>
+  <tr><td>6. 5414 Yadkin Rd</td><td class="n">$202.99</td><td class="n">&minus;20%</td><td>Freestanding, fee simple (&minus;12%); LC commercial zoning allows retail and other uses (&minus;8%).</td><td class="n">$162.39</td></tr>
+  <tr class="tot"><td>Adjusted range / mean</td><td class="n">$139&ndash;$203</td><td class="n"></td><td>Mean $159.39 &middot; median $161.30 &middot; adjusted range only $150&ndash;$166</td><td class="n">$160.00</td></tr>
+ </table></div>
+ <div class="grid2" style="margin-top:14px">
+  <div>
+   <h3 style="margin-top:0">How We Got There</h3>
+   <p>Before adjustment the comps range from $139 to $203/SF. After adjustment they fall between $150 and $166/SF. The two Midtown Office Park condo sales on Fort Bragg Road are the closest matches: same product type, similar unit size and a comparable central location. They adjust to $154&ndash;$164/SF.</p>
+   <p>The freestanding sales (Fairway, Melrose, Yadkin) adjust down the most. Those buyers get land, their own parking, signage control and no HOA. The Robeson Street condo adjusts up for its older, less finished building. We concluded <b>$160/SF</b>, near the middle of the range.</p>
+   <p>Each comp gets a single combined net adjustment, set by the broker's professional judgment from paired-sale tendencies in this market. This is a broker price opinion, not a USPAP appraisal.</p>
+  </div>
+  <div class="card">
+   <div class="lbl">Sales Comparison Indication</div>
+   <div class="kv"><span>Concluded $/SF</span><b>$160.00</b></div>
+   <div class="kv"><span>&times; Brochure SF</span><b>2,537 SF</b></div>
+   <div class="kv"><span>Indicated value</span><b>$405,920</b></div>
+   <div class="kv"><span>Rounded</span><b style="color:#e7c48f">$405,000</b></div>
+   <div class="kv"><span>Check: county SF</span><b>2,484 &times; $160 = $397,440</b></div>
+   <div class="kv"><span>Asking vs. indication</span><b>+$44,000 (+11%)</b></div>
+  </div>
+ </div>
+ <div class="foot"><span><b>2931 Breezewood Ave</b> &middot; Broker Price Opinion</span><span>grantmurrayre.com &middot; 910.861.0449</span></div>
+</section>
+
+<!-- 06 LEASE COMPS -->
+<section class="page">
+ <div class="bar"><span>GRANT-MURRAY REAL ESTATE</span><b>07</b></div><img class="logo" src="img/logo-green.png" alt="">
+ <div class="lbl"><i>06</i>Leasing Market</div>
+ <h2>Lease <span>Comparables</span></h2>
+ <div class="tw"><table>
+  <tr><th>Property</th><th class="n">SF</th><th class="n">Rate</th><th>Basis</th><th>Status / notes</th></tr>
+  <tr><td>2931 Breezewood Ste 200 (same bldg, 2nd fl)</td><td class="n">3,458</td><td class="n">$17.00/SF</td><td>Modified gross</td><td>Asking; competing space</td></tr>
+  <tr><td>2931 Breezewood, second unit (same bldg)</td><td class="n">1,211</td><td class="n">$19.82/SF</td><td>Gross ($2,000/mo)</td><td>Asking; competing space</td></tr>
+  <tr><td>2936 Breezewood Ste 200&ndash;201 (across street)</td><td class="n">3,130</td><td class="n">$13.42/SF</td><td>Gross; tenant pays utilities</td><td>Signed 2026; $3,500/mo rising to $4,235 in yr 3; asked $16.00</td></tr>
+  <tr><td>2901 Breezewood (Purdue Commons, 2nd fl)</td><td class="n">1,200</td><td class="n">&asymp;$17.00/SF</td><td>$15.25 + taxes/insurance</td><td>Asking; offers 3 months' rent abatement</td></tr>
+  <tr><td>2944 Breezewood Ste 202</td><td class="n">550</td><td class="n">$18.55/SF</td><td>Gross</td><td>Asking; small suite</td></tr>
+  <tr><td>2919 Breezewood (The Forum) Ste 100</td><td class="n">3,537</td><td class="n">$17.62/SF</td><td>$5,195/mo</td><td>Asking</td></tr>
+  <tr><td>2919 Breezewood (The Forum)</td><td class="n">2,800</td><td class="n">$21.00/SF</td><td>Asking</td><td>Upper end of the corridor</td></tr>
+  <tr><td>2504 Raeford Rd (Highland Executive)</td><td class="n">330</td><td class="n">$21.82/SF</td><td>Full service</td><td>Asking; very small suite</td></tr>
+  <tr><td>3410 Village Dr (medical)</td><td class="n">2,700</td><td class="n">$20.00/SF</td><td>Gross</td><td>Asking; medical build-out near Cape Fear Valley</td></tr>
+  <tr><td>639 Executive Pl (The Pinnacle)</td><td class="n">varies</td><td class="n">$23.00/SF</td><td>Incl. utilities</td><td>Asking; newer Class A&minus;</td></tr>
+ </table></div>
+ <div class="grid2" style="margin-top:14px">
+  <div>
+   <h3 style="margin-top:0">Market Rent Conclusion</h3>
+   <p>Asking rents for comparable Breezewood and Raeford Road office space run about <b>$17&ndash;$19/SF gross</b>, against market-wide averages of about $18.71&ndash;$19.14/SF. Very small suites and newer buildings ask $20&ndash;$23. The one signed deal nearby, the 2936 Breezewood lease across the street, started at <b>$13.42/SF</b>, below its $16.00 asking rate. Deals in this corridor are closing below asking.</p>
+   <p>We conclude <b>$17.50/SF modified gross</b> for the subject: landlord pays HOA, taxes and insurance; tenant pays electricity and janitorial. That is about $3,700 a month for all three suites. Leasing the suites separately could bring $18&ndash;$19/SF on the smaller ones, but with more downtime and turnover.</p>
+  </div>
+  <div class="card">
+   <div class="lbl">Rent Indicators</div>
+   <div class="kv"><span>Same-bldg asking</span><b>$17.00 &ndash; $19.82</b></div>
+   <div class="kv"><span>Corridor asking</span><b>$17.00 &ndash; $21.00</b></div>
+   <div class="kv"><span>Closest signed deal</span><b>$13.42 (yr 1)</b></div>
+   <div class="kv"><span>Market averages</span><b>$18.71 &ndash; $19.14</b></div>
+   <div class="kv"><span>Concluded rent</span><b style="color:#e7c48f">$17.50/SF MG</b></div>
+   <div class="kv"><span>Annual / monthly</span><b>$44,398 / $3,700</b></div>
+  </div>
+ </div>
+ <div class="foot"><span><b>2931 Breezewood Ave</b> &middot; Broker Price Opinion</span><span>grantmurrayre.com &middot; 910.861.0449</span></div>
+</section>
+
+<!-- 07 LEASE-UP -->
+<section class="page">
+ <div class="bar"><span>GRANT-MURRAY REAL ESTATE</span><b>08</b></div><img class="logo" src="img/logo-green.png" alt="">
+ <div class="lbl"><i>07</i>Vacancy &amp; Lease-Up</div>
+ <h2>Time on Market <span>to Lease</span></h2>
+ <div class="grid2">
+  <div>
+   <p class="lead">We estimate <b>6&ndash;9 months</b> to sign a single user for all 2,537 SF, plus about <b>1&ndash;2 months</b> for lease negotiation, permits and move-in before rent starts. Our base case is <b>9 months</b> without rent.</p>
+   <p>The best local benchmark is Srini's own suite across the street at 2936 Breezewood. It was listed for lease in August 2025 and signed in about February 2026, roughly <b>6 months</b>, at a rent below asking. The subject has the advantage of being on the first floor and turnkey, but it competes with <b>two other suites available in the same building</b> (Suite 200 at 3,458 SF and a 1,211 SF unit). Most nearby listings also offer concessions, such as three months' free rent at 2901 Breezewood.</p>
+   <h3>Estimated Months to Lease</h3>
+   <div class="tw"><table>
+    <tr><th>Scenario</th><th class="n">Size</th><th class="n">Est. months to sign</th><th>Likely user</th></tr>
+    <tr><td>All three suites, one user</td><td class="n">2,537 SF</td><td class="n">6&ndash;9</td><td>Medical, counseling, insurance or professional office</td></tr>
+    <tr><td>Suite 100 alone</td><td class="n">1,317 SF</td><td class="n">5&ndash;8</td><td>Small practice or professional office</td></tr>
+    <tr><td>Suite 103 alone</td><td class="n">747 SF</td><td class="n">4&ndash;7</td><td>Solo practitioner or small office</td></tr>
+    <tr><td>Suite 105 alone</td><td class="n">420 SF</td><td class="n">3&ndash;6</td><td>One- or two-person office</td></tr>
+    <tr class="tot"><td>Separate leasing, fully stabilized</td><td class="n">2,537 SF</td><td class="n">9&ndash;12</td><td>Three separate tenants</td></tr>
+   </table></div>
+  </div>
+  <div>
+   <div class="card">
+    <div class="lbl">Lease Commission Terms</div>
+    <p style="font-size:12px;color:#e6efe9;margin-bottom:8px">These are the lease listing terms Srini has seen before (2936 Breezewood, August 2025). We assume the same terms here.</p>
+    <div class="kv"><span>Rate, months 1&ndash;60</span><b>6% of total base rent</b></div>
+    <div class="kv"><span>Rate, after month 60</span><b>6% (initial term only)</b></div>
+    <div class="kv"><span>No cooperating agent</span><b>6% (same rate)</b></div>
+    <div class="kv"><span>When paid</span><b>&frac12; at lease signing, &frac12; at rent start</b></div>
+    <div class="kv"><span>Protection period</span><b>90 days</b></div>
+    <div class="kv"><span>Example, 5-yr lease</span><b>&asymp; $14,143</b></div>
+   </div>
+   <div class="cream" style="margin-top:12px">
+    <h3 style="margin-top:0">Lease-Up Assumptions</h3>
+    <ul class="checks">
+     <li>Five-year lease at $17.50/SF with 3% annual increases, about $235,700 in total base rent</li>
+     <li>2 months' free rent and a $3/SF allowance for paint, carpet and touch-ups</li>
+     <li>The owner pays HOA, taxes, insurance and minimum utilities while the space is vacant</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+ <div class="foot"><span><b>2931 Breezewood Ave</b> &middot; Broker Price Opinion</span><span>grantmurrayre.com &middot; 910.861.0449</span></div>
+</section>
+
+<!-- 08 INCOME -->
+<section class="page">
+ <div class="bar"><span>GRANT-MURRAY REAL ESTATE</span><b>09</b></div><img class="logo" src="img/logo-green.png" alt="">
+ <div class="lbl"><i>08</i>Investment View</div>
+ <h2>Income <span>Approach</span></h2>
+ <div class="grid2e">
+  <div>
+   <h3 style="margin-top:0">Stabilized Pro Forma</h3>
+   <div class="tw"><table>
+    <tr><th>Line item</th><th>Basis</th><th class="n">Annual</th></tr>
+    <tr><td>Potential gross rent</td><td>2,537 SF &times; $17.50 MG</td><td class="n">$44,398</td></tr>
+    <tr class="neg"><td>Vacancy &amp; collection</td><td>10%</td><td class="n">($4,440)</td></tr>
+    <tr class="tot"><td>Effective gross income</td><td></td><td class="n">$39,958</td></tr>
+    <tr><td>HOA dues (incl. water)</td><td>$672 &times; 12</td><td class="n">$8,064</td></tr>
+    <tr><td>Property taxes</td><td>$306,844 &times; 0.9485%</td><td class="n">$2,910</td></tr>
+    <tr><td>Insurance (unit interior/liability)</td><td>Estimate</td><td class="n">$900</td></tr>
+    <tr><td>Repairs &amp; reserves (interior, HVAC)</td><td>$0.50/SF</td><td class="n">$1,268</td></tr>
+    <tr><td>Management / admin</td><td>4% of EGI</td><td class="n">$1,598</td></tr>
+    <tr class="tot"><td>Total expenses</td><td>$5.81/SF &middot; 37% of EGI</td><td class="n">$14,740</td></tr>
+    <tr class="tot"><td>Net operating income</td><td></td><td class="n">$25,218</td></tr>
+   </table></div>
+   <div class="tw" style="margin-top:10px"><table>
+    <tr><th>Cap rate</th><th class="n">7.50%</th><th class="n">8.00%</th><th class="n">8.50%</th></tr>
+    <tr><td>Stabilized value</td><td class="n">$336,000</td><td class="n"><b>$315,000</b></td><td class="n">$297,000</td></tr>
+   </table></div>
+  </div>
+  <div>
+   <h3 style="margin-top:0">As-Is Vacant: Lease-Up Deductions</h3>
+   <div class="tw"><table>
+    <tr><th>Item</th><th>Basis</th><th class="n">Amount</th></tr>
+    <tr><td>Stabilized value</td><td>8.0% cap</td><td class="n">$315,222</td></tr>
+    <tr class="neg"><td>Lost rent during downtime</td><td>9 months</td><td class="n">($33,298)</td></tr>
+    <tr class="neg"><td>Carrying costs while vacant</td><td>HOA, tax, ins., utilities, 9 months</td><td class="n">($10,481)</td></tr>
+    <tr class="neg"><td>Leasing commission</td><td>6% of 5-yr total rent</td><td class="n">($14,143)</td></tr>
+    <tr class="neg"><td>Refresh allowance</td><td>$3.00/SF</td><td class="n">($7,611)</td></tr>
+    <tr class="neg"><td>Free rent</td><td>2 months</td><td class="n">($7,400)</td></tr>
+    <tr class="tot"><td>As-is investment value</td><td>Rounded</td><td class="n">$240,000</td></tr>
+   </table></div>
+   <div class="cream" style="margin-top:12px">
+    <p style="margin:0"><b>Cap rate support:</b> Srini's leased suite across the street was valued at a 7.5% cap with a tenant in place. Vacant, multi-unit Class B condo space carries re-leasing risk, so we used <b>8.0%</b>. The income approach comes in well below the sales comparison. Owner-users have been paying more for small office condos than the rent supports, and that gap is the main risk if Srini buys this to lease out.</p>
+   </div>
+  </div>
+ </div>
+ <div class="foot"><span><b>2931 Breezewood Ave</b> &middot; Broker Price Opinion</span><span>grantmurrayre.com &middot; 910.861.0449</span></div>
+</section>
+
+<!-- 09 RECONCILIATION -->
+<section class="page">
+ <div class="bar"><span>GRANT-MURRAY REAL ESTATE</span><b>10</b></div><img class="logo" src="img/logo-green.png" alt="">
+ <div class="lbl"><i>09</i>Conclusion &amp; Strategy</div>
+ <h2>Reconciliation <span>&amp; Offer Strategy</span></h2>
+ <div class="grid2">
+  <div>
+   <div class="tw"><table>
+    <tr><th>Approach</th><th class="n">Indication</th><th class="n">$/SF</th><th>Weight</th></tr>
+    <tr><td>Sales comparison (owner-user)</td><td class="n">$405,000</td><td class="n">$160</td><td>Primary</td></tr>
+    <tr><td>Income, stabilized (8.0% cap)</td><td class="n">$315,000</td><td class="n">$124</td><td>Secondary</td></tr>
+    <tr><td>Income, as-is vacant</td><td class="n">$240,000</td><td class="n">$95</td><td>Investor floor</td></tr>
+    <tr class="tot"><td>Opinion of as-is market value</td><td class="n">$390,000</td><td class="n">$154</td><td>Range $375K&ndash;$405K</td></tr>
+   </table></div>
+   <p style="margin-top:10px">We set the value at <b>$390,000</b>, a little below the sales comparison. The suites are vacant, two other suites in the building are for lease, the square footage is in question, and the nearest signed lease shows rents are coming in under asking. The asking price of $449,000 ($177/SF) is above every adjusted condo comp.</p>
+   <h3>Yield on Total Cost to Srini</h3>
+   <div class="tw"><table>
+    <tr><th>Purchase price</th><th class="n">+ Lease-up cash*</th><th class="n">All-in cost</th><th class="n">Stabilized NOI</th><th class="n">Yield on cost</th></tr>
+    <tr><td>$350,000</td><td class="n">$39,635</td><td class="n">$389,635</td><td class="n">$25,218</td><td class="n">6.5%</td></tr>
+    <tr><td>$375,000</td><td class="n">$39,635</td><td class="n">$414,635</td><td class="n">$25,218</td><td class="n">6.1%</td></tr>
+    <tr><td>$390,000</td><td class="n">$39,635</td><td class="n">$429,635</td><td class="n">$25,218</td><td class="n">5.9%</td></tr>
+    <tr><td>$449,000 (ask)</td><td class="n">$39,635</td><td class="n">$488,635</td><td class="n">$25,218</td><td class="n">5.2%</td></tr>
+   </table></div>
+   <p class="note" style="margin-top:4px">*Lease-up cash covers carrying costs, the leasing commission, the refresh allowance and free rent. It excludes lost rent and closing costs.</p>
+  </div>
+  <div>
+   <div class="card">
+    <div class="lbl">Why Offer Under Asking</div>
+    <ul class="checks">
+     <li>The adjusted condo comps cluster at $150&ndash;$166/SF; the ask is $177/SF.</li>
+     <li>The listing price per SF went up when the square footage was corrected.</li>
+     <li>The suites are vacant, with an estimated 6&ndash;9 months to lease and two competing suites in the building.</li>
+     <li>The 2026 county value is $306,844, about 68% of the asking price.</li>
+     <li>Rent supports about $315,000 once stabilized.</li>
+    </ul>
+    <div class="lbl" style="margin-top:12px">What Works for Srini</div>
+    <ul class="checks">
+     <li>Renovated, turnkey first-floor space across the street from his JJD Learning Academy suite</li>
+     <li>Separately deeded units: lease them together or apart, or sell one later to recover cost</li>
+     <li>Raeford Road retail draw, plenty of parking and a professional brick building</li>
+    </ul>
+   </div>
+   <div class="cream" style="margin-top:12px">
+    <p style="margin:0"><b>Suggested structure:</b> Open at <b>$350,000</b> and aim to settle at <b>$365,000&ndash;$380,000</b>. Ask for a 45-day due diligence period covering the HOA budget, reserves, minutes and any special assessments, a survey or measurement of the square footage, and HVAC and roof records. Don't go above $390,000 unless Srini plans to occupy part of the space himself.</p>
+   </div>
+  </div>
+ </div>
+ <div class="foot"><span><b>2931 Breezewood Ave</b> &middot; Broker Price Opinion</span><span>grantmurrayre.com &middot; 910.861.0449</span></div>
+</section>
+
+<!-- 10 NOTES / LIMITATIONS / PREPARED -->
+<section class="page">
+ <div class="bar"><span>GRANT-MURRAY REAL ESTATE</span><b>11</b></div><img class="logo" src="img/logo-green.png" alt="">
+ <div class="lbl"><i>10</i>Sources &amp; Terms</div>
+ <h2>Notes, Limitations <span>&amp; Contact</span></h2>
+ <div class="grid2e">
+  <div>
+   <h3 style="margin-top:0">Source Notes</h3>
+   <p class="note">Subject facts: GMRE sale brochure (Dec 2026); <a href="https://www.loopnet.com/Listing/2931-Breezewood-Ave-Fayetteville-NC/43129608/">LoopNet listing 43129608</a>. County data: Cumberland County CAMA and GIS (taxpwa.co.cumberland.nc.us; Tax/Parcels MapServer). Sale prices come from deed excise stamps (stamps &times; $500) recorded in the Cumberland County Register of Deeds.</p>
+   <p class="note">Tax rates: <a href="https://www.cumberlandcountync.gov/departments/tax-group/tax/tax-rates">Cumberland County FY2027 tax rates</a> (County 0.499 + Fayetteville 0.4495 = 0.9485 per $100).</p>
+   <p class="note">Lease comps: <a href="https://www.loopnet.com/Listing/2931-Breezewood-Ave-Fayetteville-NC/41440092/">2931 Breezewood Ste 200</a>; <a href="https://www.showcase.com/2931-breezewood-ave-fayetteville-nc-28303/43004579/">2931 Breezewood 1,211 SF</a>; <a href="https://www.cityfeet.com/cont/listing/2901-breezewood-ave-fayetteville-nc-28303/cs24959929">2901 Breezewood</a>; <a href="https://www.loopnet.com/Listing/2944-Breezewood-Ave-Fayetteville-NC/20595794/">2944 Breezewood</a>; <a href="https://www.loopnet.com/Listing/2936-Breezewood-Ave-Fayetteville-NC/35295294/">2936 Breezewood</a>; <a href="https://www.showcase.com/2919-breezewood-ave-fayetteville-nc-28303/30755221/">2919 Breezewood</a>; <a href="https://www.franklinjohnsoncommercial.com/wp-content/uploads/2024/04/Property-Flyer-1.pdf">The Forum flyer</a>; <a href="https://www.propertyshark.com/cre/commercial-property/us/nc/fayetteville/highland-executive-building/">Highland Executive</a>; <a href="https://www.propertyshark.com/cre/commercial-property/us/nc/fayetteville/medical-office-building-next-to-cape-fear-valley-medical-center/">3410 Village Dr</a>; <a href="https://www.loopnet.com/Listing/639-Executive-Pl-Fayetteville-NC/31061946/">639 Executive Pl</a>.</p>
+   <p class="note">Market averages: <a href="https://www.commercialcafe.com/commercial-real-estate/us/nc/fayetteville/">CommercialCafe</a>; <a href="https://realmo.com/office-properties/for-lease/nc/fayetteville/">Realmo</a>. 5511 Ramsey #201: <a href="https://raleighrealty.com/home/5511-ramsey-st-201-fayetteville-nc-28311-671f7a54">Raleigh Realty</a>. Lease commission terms: NCAR Form 572 lease listing, 2936 Breezewood (8/25/2025).</p>
+  </div>
+  <div>
+   <h3 style="margin-top:0">Limitations</h3>
+   <p class="note">This is a broker price opinion prepared by a licensed North Carolina real estate broker under NCGS 93A-83. It is not an appraisal and was not prepared under USPAP. It may not be used to originate a mortgage loan. All adjustments reflect the broker's professional judgment.</p>
+   <p class="note">Square footage, HOA dues, renovation dates and system ages come from the listing materials and county records and were not measured or inspected. The brochure (2,537 SF) and county (2,484 SF) areas differ. The parcel numbers on LoopNet don't match the county REIDs, and the listing's Opportunity Zone claim has not been verified. Sale prices are based on excise stamps and may include personal property or reflect non-arm's-length terms. Lease rates are mostly asking rents. The HOA budget, reserves, any special assessments, the condo declaration's use restrictions and the title were not reviewed. This analysis is for the client's use in evaluating a purchase and should not be relied on by others.</p>
+   <div class="card" style="margin-top:12px">
+    <div class="grid2e" style="gap:16px">
+     <div>
+      <div class="lbl">Prepared by</div>
+      <p style="font-size:11.5px;line-height:1.5;margin:0;color:#f2f2f2"><b style="color:#fff">Patrick Murray, CCIM, SIOR</b><br>Principal / Broker in Charge<br>Grant-Murray Real Estate, LLC<br>150 N. McPherson Church Rd<br>Fayetteville, NC 28303<br>O: 910.829.1617 &middot; M: 910.861.0449<br>patrick@grantmurrayre.com</p>
+     </div>
+     <div>
+      <div class="lbl">Prepared for</div>
+      <p style="font-size:11.5px;line-height:1.5;margin:0;color:#f2f2f2"><b style="color:#fff">Srini (Srinivas Perumandla)</b><br>Managing Member<br>Seymour Investments LLC<br><br>Effective date:<br>December 16, 2026</p>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="foot"><span><b>2931 Breezewood Ave</b> &middot; Broker Price Opinion</span><span>grantmurrayre.com &middot; 910.861.0449</span></div>
+</section>
+</body>
+</html>
